@@ -1,0 +1,59 @@
+@import 'variables';  // Сначала переменные
+@import 'base';       // Базовые стили
+@import 'originalblocks';  // Стили для оригинальных блоков (header, hero, advantages, etc)
+@import 'popup';      // Стили для попапов
+@import 'components'; // Стили для компонентов
+@import 'blocks';     // Дополнительные блоки
+@import 'new_blocks'; // Новые блоки, добавленные позже
+
+/* Обновленные стили для блока курсов в стиле экзаменов */
+.course-card {
+  background-color: $light-color;
+  border-radius: $border-radius-lg;
+  padding: 1.5rem;
+  box-shadow: $shadow-md;
+  transition: $transition-medium;
+  border-top: 4px solid $primary-color;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-lg;
+  }
+
+  &__header {
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: $secondary-color;
+  }
+
+  &__subtitle {
+    font-size: 0.875rem;
+    color: $gray-color;
+  }
+
+  &__features {
+    list-style: none;
+    margin-bottom: 1.5rem;
+
+    li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.875rem;
+      color: $text-color;
+
+      &:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: $primary-color;
+        font-weight: bold;
+      }
+    }
+  }
+}

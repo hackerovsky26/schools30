@@ -1,0 +1,47 @@
+<!-- Попап с формой заявки -->
+<div class="popup" id="requestPopup">
+    <div class="popup__overlay"></div>
+    <div class="popup__content">
+        <button class="popup__close" aria-label="Закрыть">×</button>
+        <div class="popup__header">
+            <h3 class="popup__title">Запишитесь на бесплатный урок</h3>
+            <p class="popup__subtitle">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+        </div>
+        <form class="popup__form form">
+            <div class="form__group">
+                <input type="text" class="form__input" placeholder="Ваше имя *" required>
+            </div>
+            <div class="form__group">
+                <input type="tel" class="form__input" placeholder="Ваш телефон *" required>
+            </div>
+            <div class="form__group">
+                <input type="email" class="form__input" placeholder="Ваш E-mail" required>
+            </div>
+            <div class="form__group">
+                <select class="form__select">
+                    <option value="" disabled selected>Выберите направление</option>
+                    <option value="adults">Курсы для взрослых</option>
+                    <option value="kids">Курсы для детей</option>
+                    <option value="teens">Курсы для подростков</option>
+                    <option value="business">Бизнес-английский</option>
+                    <option value="exams">Подготовка к экзаменам</option>
+                </select>
+            </div>
+            <div class="form__actions">
+                <button type="submit" class="form__button button button--primary button--large">Отправить заявку</button>
+            </div>
+            <div class="form__privacy">
+                <label class="form__privacy-label">
+                    <input type="checkbox" class="form__privacy-checkbox" checked>
+                    <span class="form__privacy-text">Я согласен с <a href="#">политикой конфиденциальности</a></span>
+                </label>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Фиксированная кнопка для открытия формы -->
+<div class="hero__actions">
+    <a href="#" class="cta-button cta-button--large open-popup" data-popup="true" data-course="adults">Записаться на бесплатный урок</a>
+    <a href="#" class="cta-button cta-button--outline-white cta-button--large">Пройти тест на уровень</a>
+</div>

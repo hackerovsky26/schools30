@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы английского языка - London Express</title>
+    <meta name="description" content="Начните курсы английского языка с нуля до продвинутого уровня в London Express. Эффективное изучение английского языка с профессиональными преподавателями.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="header__top">
+          <div class="container">
+            <div class="header__top-wrapper">
+              <div class="header__city-selector">
+                <button class="header__city-btn">
+                  <svg class="header__city-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 0C5.3 0 3.1 2.1 3.1 4.9C3.1 8.4 8 14 8 14C8 14 12.9 8.4 12.9 4.9C12.9 2.1 10.7 0 8 0ZM8 6.8C6.9 6.8 6.1 5.9 6.1 4.9C6.1 3.9 7 3 8 3C9 3 9.9 3.9 9.9 4.9C9.9 5.9 9.1 6.8 8 6.8Z" fill="currentColor"/>
+                  </svg>
+                  <span class="header__current-city">Екатеринбург</span>
+                  <svg class="header__dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                
+                <div class="header__city-dropdown">
+                  <div class="header__city-search">
+                    <input type="text" class="header__city-input" placeholder="Поиск города...">
+                  </div>
+                  <div class="header__city-list">
+                    <button class="header__city-option header__city-option--active">Екатеринбург</button>
+                    <button class="header__city-option">Москва</button>
+                    <button class="header__city-option">Санкт-Петербург</button>
+                    <button class="header__city-option">Новосибирск</button>
+                    <button class="header__city-option">Казань</button>
+                    <button class="header__city-option">Нижний Новгород</button>
+                    <button class="header__city-option">Челябинск</button>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="header__schools">
+                <button class="header__schools-btn">
+                  <span>ул. Малышева, 105</span>
+                  <svg class="header__dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                
+                <div class="header__schools-dropdown">
+                  <div class="header__schools-list">
+                    <div class="header__school-item header__school-item--active">
+                      <div class="header__school-address">ул. Малышева, 105</div>
+                      <div class="header__school-phone">
+                        <a href="tel:+73432054040">+7 (343) 205-40-40</a>
+                      </div>
+                      <div class="header__school-hours">9:00 - 20:00</div>
+                    </div>
+                    <div class="header__school-item">
+                      <div class="header__school-address">ул. Фурманова, 103</div>
+                      <div class="header__school-phone">
+                        <a href="tel:+73432054242">+7 (343) 205-42-42</a>
+                      </div>
+                      <div class="header__school-hours">10:00 - 21:00</div>
+                    </div>
+                    <div class="header__school-item">
+                      <div class="header__school-address">ул. Готвальда, 14</div>
+                      <div class="header__school-phone">
+                        <a href="tel:+73432054545">+7 (343) 205-45-45</a>
+                      </div>
+                      <div class="header__school-hours">9:00 - 20:00</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="header__contacts">
+                <a href="tel:+73432054040" class="header__phone">+7 (343) 205-40-40</a>
+                <a href="mailto:info@london-express.ru" class="header__email">info@london-express.ru</a>
+              </div>
+              
+              <div class="header__social">
+                <a href="#" class="header__social-link">
+                  <img src="images/icons/wa.svg" alt="">
+                </a>
+                <a href="#" class="header__social-link">
+                    <img src="images/icons/telegram.svg" alt="">
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="header__main">
+          <div class="container">
+            <div class="header__main-wrapper">
+              <a href="/" class="header__logo">
+                <img class="header__logo-img" width="180" height="46" src="/images/logo.svg">
+              </a>
+
+              <!-- Мини-контакты, которые видны только при прокрутке -->
+            <div class="header__mini-contacts">
+                <div class="header__mini-city">
+                <svg class="header__city-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 0C5.3 0 3.1 2.1 3.1 4.9C3.1 8.4 8 14 8 14C8 14 12.9 8.4 12.9 4.9C12.9 2.1 10.7 0 8 0ZM8 6.8C6.9 6.8 6.1 5.9 6.1 4.9C6.1 3.9 7 3 8 3C9 3 9.9 3.9 9.9 4.9C9.9 5.9 9.1 6.8 8 6.8Z" fill="currentColor"/>
+                </svg>
+                <span class="header__mini-city-name">Екатеринбург</span>
+                </div>
+                <a href="tel:+73432054040" class="header__mini-phone">+7 (343) 205-40-40</a>
+            </div>
+              
+              <nav class="header__nav">
+                <ul class="header__menu">
+                  <li class="header__menu-item header__menu-item--has-children">
+                    <a href="#" class="header__menu-link">Курсы для взрослых</a>
+                    <div class="header__submenu">
+                      <div class="header__submenu-wrapper">
+                        <div class="header__submenu-column">
+                          <div class="header__submenu-title">Уровни обучения</div>
+                          <ul class="header__submenu-list">
+                            <li><a href="#">Для начинающих (A1)</a></li>
+                            <li><a href="#">Для продолжающих (A2-B1)</a></li>
+                            <li><a href="#">Для продвинутых (B2-C1)</a></li>
+                          </ul>
+                        </div>
+                        <div class="header__submenu-column">
+                          <div class="header__submenu-title">Специальные курсы</div>
+                          <ul class="header__submenu-list">
+                            <li><a href="#">Разговорный английский</a></li>
+                            <li><a href="#">Бизнес-английский</a></li>
+                            <li><a href="#">Подготовка к IELTS</a></li>
+                            <li><a href="#">Подготовка к TOEFL</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="header__menu-item header__menu-item--has-children">
+                    <a href="#" class="header__menu-link">Курсы для детей</a>
+                    <div class="header__submenu">
+                      <div class="header__submenu-wrapper">
+                        <div class="header__submenu-column">
+                          <div class="header__submenu-title">По возрасту</div>
+                          <ul class="header__submenu-list">
+                            <li><a href="#">Для дошкольников (4-6 лет)</a></li>
+                            <li><a href="#">Для младших школьников (7-10 лет)</a></li>
+                            <li><a href="#">Для подростков (11-17 лет)</a></li>
+                          </ul>
+                        </div>
+                        <div class="header__submenu-column">
+                          <div class="header__submenu-title">Специальные программы</div>
+                          <ul class="header__submenu-list">
+                            <li><a href="#">Подготовка к ОГЭ/ЕГЭ</a></li>
+                            <li><a href="#">Летние интенсивы</a></li>
+                            <li><a href="#">Разговорные клубы</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="header__menu-item">
+                    <a href="#" class="header__menu-link">Для бизнеса</a>
+                  </li>
+                  <li class="header__menu-item">
+                    <a href="#" class="header__menu-link">О школе</a>
+                  </li>
+                  <li class="header__menu-item">
+                    <a href="#" class="header__menu-link">Контакты</a>
+                  </li>
+                </ul>
+              </nav>
+              
+              <div class="header__actions">
+                <a href="#" class="button button--outline-secondary">Личный кабинет</a>
+                <a href="#" class="button button--primary">Записаться</a>
+              </div>
+              
+              <button class="header__burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Мобильное меню -->
+        <div class="header__mobile-menu">
+          <div class="header__mobile-top">
+            <div class="header__mobile-city">
+              <svg class="header__city-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 0C5.3 0 3.1 2.1 3.1 4.9C3.1 8.4 8 14 8 14C8 14 12.9 8.4 12.9 4.9C12.9 2.1 10.7 0 8 0ZM8 6.8C6.9 6.8 6.1 5.9 6.1 4.9C6.1 3.9 7 3 8 3C9 3 9.9 3.9 9.9 4.9C9.9 5.9 9.1 6.8 8 6.8Z" fill="currentColor"/>
+              </svg>
+              <span>Екатеринбург</span>
+            </div>
+            <div class="header__mobile-close">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          
+          <nav class="header__mobile-nav">
+            <ul class="header__mobile-menu-list">
+              <li class="header__mobile-menu-item header__mobile-menu-item--has-children">
+                <a href="#" class="header__mobile-menu-link">Курсы для взрослых</a>
+                <button class="header__mobile-submenu-toggle">
+                  <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </button>
+                <ul class="header__mobile-submenu">
+                  <li><a href="#">Для начинающих (A1)</a></li>
+                  <li><a href="#">Для продолжающих (A2-B1)</a></li>
+                  <li><a href="#">Для продвинутых (B2-C1)</a></li>
+                  <li><a href="#">Разговорный английский</a></li>
+                  <li><a href="#">Бизнес-английский</a></li>
+                  <li><a href="#">Подготовка к IELTS</a></li>
+                  <li><a href="#">Подготовка к TOEFL</a></li>
+                </ul>
+              </li>
+              <!-- Другие пункты мобильного меню -->
+            </ul>
+          </nav>
+          
+          <div class="header__mobile-contacts">
+            <div class="header__mobile-address">ул. Малышева, 105</div>
+            <a href="tel:+73432054040" class="header__mobile-phone">+7 (343) 205-40-40</a>
+            <div class="header__mobile-hours">Ежедневно с 9:00 до 20:00</div>
+          </div>
+          
+          <div class="header__mobile-actions">
+            <a href="#" class="button button--outline-secondary button--full">Личный кабинет</a>
+            <a href="#" class="button button--primary button--full">Записаться</a>
+          </div>
+        </div>
+      </header>
+
+    <section class="hero-modern">
+        <div class="hero-modern__background">
+          <div class="hero-modern__shape hero-modern__shape--1"></div>
+          <div class="hero-modern__shape hero-modern__shape--2"></div>
+          <div class="hero-modern__shape hero-modern__shape--3"></div>
+          <div class="hero-modern__overlay"></div>
+        </div>
+        
+        <div class="container">
+          <div class="hero-modern__wrapper">
+            <div class="hero-modern__content">
+              
+              <h1 class="hero-modern__title">
+                <span>Изучайте</span> <span class="dynamic-text" id="dynamic-word"></span> <span class="hero-modern__title-accent">с удовольствием</span>
+              </h1>
+              
+              <div class="hero-modern__features">
+                <div class="hero-modern__feature">
+                  <div class="hero-modern__feature-icon">📚</div>
+                  <div class="hero-modern__feature-text">Современные методики</div>
+                </div>
+                <div class="hero-modern__feature">
+                  <div class="hero-modern__feature-icon">👨‍🏫</div>
+                  <div class="hero-modern__feature-text">Опытные преподаватели</div>
+                </div>
+                <div class="hero-modern__feature">
+                  <div class="hero-modern__feature-icon">🌍</div>
+                  <div class="hero-modern__feature-text">Обучачение в путешествиях</div>
+                </div>
+              </div>
+              
+              <p class="hero-modern__text">
+                Наша школа предлагает эффективные курсы английского и китайского языка для всех возрастов и уровней. Начните говорить на иностранных языках уже через 2 месяца!
+              </p>
+              
+              <div class="hero-modern__actions">
+                <a href="#" class="button button--primary button--large hero-modern__button">
+                  Пробный урок
+                  <svg class="hero-modern__button-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M13.3333 7.5L16.6667 10.8333M16.6667 10.8333L13.3333 14.1667M16.6667 10.8333H3.33333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="#" class="hero-modern__video-link">
+                  <div class="hero-modern__video-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M10 8.5L16 12L10 15.5V8.5Z" fill="currentColor"/>
+                      <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                  </div>
+                  <span>Смотреть видео о школе</span>
+                </a>
+              </div>
+              
+              <div class="hero-modern__stats">
+                <div class="hero-modern__stat">
+                  <div class="hero-modern__stat-number">1200+</div>
+                  <div class="hero-modern__stat-text">довольных студентов</div>
+                </div>
+                <div class="hero-modern__stat">
+                  <div class="hero-modern__stat-number">15+</div>
+                  <div class="hero-modern__stat-text">лет опыта</div>
+                </div>
+                <div class="hero-modern__stat">
+                  <div class="hero-modern__stat-number">98%</div>
+                  <div class="hero-modern__stat-text">сдают экзамены</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="hero-modern__image">
+              <div class="hero-modern__image-wrapper">
+                <img src="images/hero_1.jpg" alt="Изучение английского языка" class="hero-modern__img">
+                <div class="hero-modern__image-accent">
+                  <div class="hero-modern__accent-item hero-modern__accent-item--0">
+                    <div class="hero-modern__accent-icon">🇨🇳</div>
+                    <div class="hero-modern__accent-text">китайский</div>
+                  </div>
+                  <div class="hero-modern__accent-item hero-modern__accent-item--1">
+                    <div class="hero-modern__accent-icon">🇬🇧</div>
+                    <div class="hero-modern__accent-text">английский</div>
+                  </div>
+                  <div class="hero-modern__accent-item hero-modern__accent-item--2">
+                    <div class="hero-modern__accent-icon">🎓</div>
+                    <div class="hero-modern__accent-text">сертификаты</div>
+                  </div>
+                  <div class="hero-modern__accent-item hero-modern__accent-item--3">
+                    <div class="hero-modern__accent-icon">🚀</div>
+                    <div class="hero-modern__accent-text">быстрый прогресс</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-modern__wave"></div>
+      </section>
+
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section-title">Школа английского языка "London Express"</h2>
+            <p class="section-description">
+                Мы предлагаем инновационные методики обучения английскому языку для детей и взрослых,
+                а также подготовку к международным экзаменам, корпоративное обучение, изучение иностранных языков за рубежом.
+            </p>
+            <div class="advantages__grid">
+                <div class="advantages__item">
+                    <div class="advantages__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/woman-teacher_1f469-200d-1f3eb.png" alt="Преимущество">
+                    </div>
+                    <h3 class="advantages__title">Опытные преподаватели</h3>
+                    <p class="advantages__text">Профессиональные учителя с международными сертификатами</p>
+                </div>
+                <div class="advantages__item">
+                    <div class="advantages__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/graduation-cap_1f393.png" alt="Преимущество">
+                    </div>
+                    <h3 class="advantages__title">Международные экзамены</h3>
+                    <p class="advantages__text">Подготовка к Cambridge Exams, IELTS, TOEFL и другим</p>
+                </div>
+                <div class="advantages__item">
+                    <div class="advantages__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/laptop_1f4bb.png" alt="Преимущество">
+                    </div>
+                    <h3 class="advantages__title">Современные методики</h3>
+                    <p class="advantages__text">Коммуникативный подход, эффективные учебные программы</p>
+                </div>
+                <div class="advantages__item">
+                    <div class="advantages__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/calendar_1f4c5.png" alt="Преимущество">
+                    </div>
+                    <h3 class="advantages__title">Удобное расписание</h3>
+                    <p class="advantages__text">Гибкий график занятий с учетом ваших пожеланий</p>
+                </div>
+            </div>
+            <div class="advantages__action">
+                <a href="#" class="button button--primary open-popup" data-popup="true">Узнать больше о школе</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses">
+        <div class="container">
+            <h2 class="section-title">Курсы английского языка для детей и взрослых</h2>
+            <p class="section-description">
+                Наши учебные программы построены в соответствии с общеевропейской шкалой языковых компетенций (CEFR).
+                Мы предлагаем курсы для всех возрастов и уровней владения английским языком.
+            </p>
+            <div class="courses__tabs">
+                <button class="courses__tab courses__tab--active" data-tab="adults">Для взрослых</button>
+                <button class="courses__tab" data-tab="kids">Для детей</button>
+            </div>
+            <div class="courses__content">
+                <div class="courses__panel courses__panel--active" data-panel="adults">
+                    <div class="courses__grid">
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">Feel Free</h3>
+                                    <div class="course-card__cost">от 390 ₽</div>
+                                </div>
+                                <p class="course-card__subtitle">Базовый курс для взрослых</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Комфортный темп обучения</li>
+                                    <li>2 раза в неделю по 90 минут</li>
+                                    <li>Группы до 8 человек</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="adults">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">BusyPeople</h3>
+                                    <div class="course-card__cost">от 390₽</div>
+                                </div>
+                                <p class="course-card__subtitle">Интенсивный курс</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Для занятых людей</li>
+                                    <li>3 раза в неделю по 60 минут</li>
+                                    <li>Быстрый результат</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="adults">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">Quick Start</h3>
+                                    <div class="course-card__cost">от 390 ₽</div>
+                                </div>
+                                
+                                <p class="course-card__subtitle">Для начинающих с нуля</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Базовая грамматика</li>
+                                    <li>Разговорная практика</li>
+                                    <li>Понимание на слух</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="adults">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="courses__panel" data-panel="kids">
+                    <div class="courses__grid">
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">Kids Club Junior</h3>
+                                    <div class="course-card__cost">от 390 ₽</div>
+                                </div>
+                                
+                                <p class="course-card__subtitle">Для детей 3-6 лет</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Игровой формат</li>
+                                    <li>Развитие навыков общения</li>
+                                    <li>Погружение в языковую среду</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="kids">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">Kids Club</h3>
+                                    <div class="course-card__cost">от 390 ₽</div>
+                                </div>
+                                
+                                <p class="course-card__subtitle">Для детей 7-13 лет</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Коммуникативная методика</li>
+                                    <li>Интерактивные занятия</li>
+                                    <li>Регулярная практика</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="kids">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__header">
+                                <div class="course-card__title-wrap">
+                                    <h3 class="course-card__title">Smart Teens</h3>
+                                    <div class="course-card__cost">от 390 ₽</div>
+                                </div>
+                                <p class="course-card__subtitle">Для подростков 13-17 лет</p>
+                            </div>
+                            <div class="course-card__content">
+                                <ul class="course-card__features">
+                                    <li>Современные темы</li>
+                                    <li>Подготовка к экзаменам</li>
+                                    <li>Разговорный клуб</li>
+                                </ul>
+                                <a href="#" class="button button--primary button--small open-popup" data-popup="true" data-course="teens">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__action">
+                <a href="#" class="button button--blue button--large">Смотреть все курсы</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="exams">
+        <div class="container">
+            <h2 class="section-title">Международные экзамены</h2>
+            <p class="section-description">
+                C 2015 года школа London Express является авторизованным экзаменационным центром Cambridge Assessment English.
+                Мы проводим экзамены и выдаем международные сертификаты, признанные во всем мире.
+            </p>
+            <div class="exams__grid">
+                <div class="exam-card">
+                    <h3 class="exam-card__title">YLE</h3>
+                    <p class="exam-card__subtitle">YLE - Cambridge English: Young Learners</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Подготовиться к экзамену</a>
+                </div>
+                <div class="exam-card">
+                    <h3 class="exam-card__title">KET</h3>
+                    <p class="exam-card__subtitle">KET - Cambridge English: Key</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Ознакомится</a>
+                </div>
+                <div class="exam-card">
+                    <h3 class="exam-card__title">PET</h3>
+                    <p class="exam-card__subtitle">PET - Cambridge English: Preliminary</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Посмотреть программу</a>
+                </div>
+                <div class="exam-card">
+                    <h3 class="exam-card__title">FCE</h3>
+                    <p class="exam-card__subtitle">FCE - Cambridge English: First</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Записаться</a>
+                </div>
+                <div class="exam-card">
+                    <h3 class="exam-card__title">CAE</h3>
+                    <p class="exam-card__subtitle">CAE - Cambridge English: Advanced</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Задать вопрос</a>
+                </div>
+                <div class="exam-card">
+                    <h3 class="exam-card__title">CPE</h3>
+                    <p class="exam-card__subtitle">CPE - Certificate of Proficiency in English</p>
+                    <a href="#" class="button button--small open-popup" data-popup="true" data-course="exams">Бесплатная консультация</a>
+                </div>
+            </div>
+            <div class="exams__action">
+                <a href="#" class="button button--primary button--large">Все экзамены</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="callback">
+        <div class="container">
+            <div class="callback__wrapper">
+                <div class="callback__content">
+                    <h2 class="callback__title">Запишитесь на FREE консультацию</h2>
+                    <p class="callback__subtitle">Не знаете, какой курс выбрать? Наши специалисты помогут определиться. Оставьте заявку сейчас!</p>
+                    
+                </div>
+                <div class="callback__wrapper-image">
+                    <img src="images/hand.png" alt="">
+                </div>
+                <form class="callback__form form">
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Имя *" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" class="form__input" placeholder="Телефон *" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" class="form__input" placeholder="E-mail: primer@email.ru">
+                    </div>
+                    <div class="form__actions">
+                        <button type="submit" class="form__button button button--primary button--large">Отправить</button>
+                    </div>
+                    <div class="form__privacy">
+                        <label class="form__privacy-label">
+                            <input type="checkbox" class="form__privacy-checkbox" checked>
+                            <span class="form__privacy-text">Я согласен с <a href="#">политикой конфиденциальности</a></span>
+                        </label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="teachers">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Наши преподаватели</h2>
+                <p class="section__subtitle">Все преподаватели London Express имеют высшее образование и сертификаты международного образца. Наши учителя проходят постоянное обучение и аттестацию.</p>
+            </div>
+            
+            <div class="teachers__slider-container">
+                <div class="teachers__slider">
+                    <div class="teachers__grid">
+                        <!-- Другие карточки преподавателей -->
+                        <div class="teachers__slide">
+                            <div class="teacher-card">
+                                <div class="teacher-card__image">
+                                    <img src="https://ext.same-assets.com/1692223197/2705978156.jpeg" alt="Преподаватель Татьяна Захарова">
+                                </div>
+                                <h3 class="teacher-card__name">Татьяна Захарова</h3>
+                                <p class="teacher-card__position">Преподаватель английского</p>
+                                <a href="#" class="button button--small button--outline open-popup" data-popup="true">Записаться на урок</a>
+                            </div>
+                        </div>
+                        <div class="teachers__slide">
+                            <div class="teacher-card">
+                                <div class="teacher-card__image">
+                                    <img src="https://ext.same-assets.com/930042074/2086429259.jpeg" alt="Преподаватель Екатерина Марухно">
+                                </div>
+                                <h3 class="teacher-card__name">Екатерина Марухно</h3>
+                                <p class="teacher-card__position">Преподаватель английского</p>
+                                <a href="#" class="button button--small button--outline open-popup" data-popup="true">Записаться на урок</a>
+                            </div>
+                        </div>
+                        <div class="teachers__slide">
+                            <div class="teacher-card">
+                                <div class="teacher-card__image">
+                                    <img src="https://ext.same-assets.com/495004438/981617525.jpeg" alt="Преподаватель Елизавета Гаврилова">
+                                </div>
+                                <h3 class="teacher-card__name">Елизавета Гаврилова</h3>
+                                <p class="teacher-card__position">Преподаватель английского</p>
+                                <a href="#" class="button button--small button--outline open-popup" data-popup="true">Записаться на урок</a>
+                            </div>
+                        </div>
+                        <div class="teachers__slide">
+                            <div class="teacher-card">
+                                <div class="teacher-card__image">
+                                    <img src="https://ext.same-assets.com/2053166388/733099614.jpeg" alt="Преподаватель Виктория Люсеро">
+                                </div>
+                                <h3 class="teacher-card__name">Виктория Люсеро</h3>
+                                <p class="teacher-card__position">Преподаватель английского</p>
+                                <a href="#" class="button button--small button--outline open-popup" data-popup="true">Записаться на урок</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Навигационные стрелки для слайдера -->
+                <!-- <div class="teachers__arrows">
+                    <button class="teachers__arrow teachers__arrow--prev">
+                        <span class="arrow-icon">←</span>
+                    </button>
+                    <button class="teachers__arrow teachers__arrow--next">
+                        <span class="arrow-icon">→</span>
+                    </button>
+                </div> -->
+            </div>
+            
+            <div class="teachers__action">
+                <a href="#" class="button button--primary button--large">Все преподаватели</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="online-learning section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Современный личный кабинет</h2>
+                <p class="section__subtitle">Следите за прогрессом в удобное время из любой точки мира.</br> Stay in touch со школой в любой момент.</p>
+            </div>
+            <div class="online-learning__content">
+                <div class="online-learning__image">
+                    <img src="images/lk.jpg" alt="Онлайн-обучение английскому">
+                </div>
+                <div class="online-learning__info">
+                    <h3 class="online-learning__title">Интерактивность & Геймификация</h3>
+                    <p class="online-learning__text">Наша платформа предлагает в отдельных случаях онлайн отработки, записи разговорных клубов.</p>
+                    <ul class="online-learning__features">
+                        <li class="online-learning__feature">Индивидуальный подход к каждому студенту</li>
+                        <li class="online-learning__feature">Современная образовательная платформа</li>
+                        <li class="online-learning__feature">Интерактивные учебные материалы</li>
+                        <li class="online-learning__feature">Удобное расписание и гибкий график занятий</li>
+                    </ul>
+                    <div class="online-learning__actions">
+                        <a href="#" class="button button--primary open-popup" data-popup="true">Начать учиться онлайн</a>
+                        <a href="#" class="button button--secondary">Узнать больше</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="corporate section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Корпоративное обучение</h2>
+                <p class="section__subtitle">Развивайте языковые навыки сотрудников вашей компании</p>
+            </div>
+            <div class="corporate__wrapper">
+                <div class="corporate__content">
+                    <div class="corporate__tabs">
+                        <button class="corporate__tab corporate__tab--active" data-target="corporatePanel1">Для бизнеса</button>
+                        <button class="corporate__tab" data-target="corporatePanel2">Индивидуальные программы</button>
+                        <button class="corporate__tab" data-target="corporatePanel3">Бизнес-английский</button>
+                    </div>
+                    <div class="corporate__panels">
+                        <div class="corporate__panel corporate__panel--active" id="corporatePanel1">
+                            <h3 class="corporate__panel-title">Повышение эффективности вашего бизнеса</h3>
+                            <p class="corporate__panel-text">Мы разрабатываем программы обучения, адаптированные под потребности вашей компании, учитывая специфику отрасли и уровень владения языком сотрудников.</p>
+                            <ul class="corporate__benefits">
+                                <li class="corporate__benefit">Обучение команд до 30 человек</li>
+                                <li class="corporate__benefit">Фокус на бизнес-коммуникации</li>
+                                <li class="corporate__benefit">Отчеты о прогрессе обучения</li>
+                                <li class="corporate__benefit">Удобное расписание для ваших сотрудников</li>
+                            </ul>
+                            <a href="#" class="button button--primary">Получить коммерческое предложение</a>
+                        </div>
+                        <div class="corporate__panel" id="corporatePanel2">
+                            <h3 class="corporate__panel-title">Индивидуальные программы для ваших сотрудников</h3>
+                            <p class="corporate__panel-text">Создаем персонализированные программы обучения, учитывающие уровень владения языком и профессиональные потребности каждого сотрудника.</p>
+                            <ul class="corporate__benefits">
+                                <li class="corporate__benefit">Оценка уровня владения языком</li>
+                                <li class="corporate__benefit">Гибкий график занятий</li>
+                                <li class="corporate__benefit">Персональный куратор</li>
+                                <li class="corporate__benefit">Регулярная отчетность о прогрессе</li>
+                            </ul>
+                            <a href="#" class="button button--primary">Запросить демо-урок</a>
+                        </div>
+                        <div class="corporate__panel" id="corporatePanel3">
+                            <h3 class="corporate__panel-title">Специализированный бизнес-английский</h3>
+                            <p class="corporate__panel-text">Курсы, разработанные для освоения деловой лексики, ведения переговоров, презентаций и эффективной коммуникации в международной среде.</p>
+                            <ul class="corporate__benefits">
+                                <li class="corporate__benefit">Бизнес-кейсы из реальной практики</li>
+                                <li class="corporate__benefit">Имитация деловых встреч и переговоров</li>
+                                <li class="corporate__benefit">Практика письменной деловой коммуникации</li>
+                                <li class="corporate__benefit">Подготовка к международным сертификациям</li>
+                            </ul>
+                            <a href="#" class="button button--primary">Узнать подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="corporate__image">
+                    <img src="images/rocketman.png" alt="Корпоративное обучение">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="materials section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Учебные материалы</h2>
+                <p class="section__subtitle">Эффективные ресурсы для изучения английского языка</p>
+            </div>
+            <div class="materials__grid">
+                <div class="materials__item">
+                    <div class="materials__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/books_1f4da.png" alt="Учебники">
+                    </div>
+                    <h3 class="materials__title">Современные учебники</h3>
+                    <p class="materials__text">Используем актуальные издания от ведущих издательств Oxford, Cambridge, Macmillan и других.</p>
+                    <a href="#" class="materials__link">Узнать больше</a>
+                </div>
+                <div class="materials__item">
+                    <div class="materials__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/laptop_1f4bb.png" alt="Интерактивные материалы">
+                    </div>
+                    <h3 class="materials__title">Интерактивные материалы</h3>
+                    <p class="materials__text">Доступ к онлайн-платформе с интерактивными заданиями, аудио и видео материалами.</p>
+                    <a href="#" class="materials__link">Узнать больше</a>
+                </div>
+                <div class="materials__item">
+                    <div class="materials__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/mobile-phone_1f4f1.png" alt="Мобильное приложение">
+                    </div>
+                    <h3 class="materials__title">Мобильное приложение</h3>
+                    <p class="materials__text">Практикуйте английский в любое время с помощью нашего удобного мобильного приложения.</p>
+                    <a href="#" class="materials__link">Узнать больше</a>
+                </div>
+                <div class="materials__item">
+                    <div class="materials__icon">
+                        <img src="https://em-content.zobj.net/source/apple/391/open-book_1f4d6.png" alt="Библиотека">
+                    </div>
+                    <h3 class="materials__title">Библиотека школы</h3>
+                    <p class="materials__text">Более 1000 книг на английском языке разных уровней сложности доступны нашим студентам.</p>
+                    <a href="#" class="materials__link">Узнать больше</a>
+                </div>
+            </div>
+            <div class="materials__action">
+                <a href="#" class="button button--primary">Посмотреть все материалы</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="events section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Мероприятия и разговорные клубы</h2>
+                <p class="section__subtitle">Практикуйте английский в неформальной обстановке</p>
+            </div>
+            <div class="events__slider">
+                <div class="events__slide">
+                    <div class="events__card">
+                        <div class="events__image">
+                            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Разговорный клуб">
+                        </div>
+                        <div class="events__date">Каждый четверг</div>
+                        <h3 class="events__title">Разговорный клуб</h3>
+                        <p class="events__description">Еженедельные встречи для практики разговорного английского на различные темы. Доступно для всех уровней.</p>
+                        <div class="events__footer">
+                            <span class="events__location">Онлайн + Офлайн</span>
+                            <a href="#" class="events__button">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="events__slide">
+                    <div class="events__card">
+                        <div class="events__image">
+                            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Киноклуб">
+                        </div>
+                        <div class="events__date">Каждая пятница</div>
+                        <h3 class="events__title">Киноклуб на английском</h3>
+                        <p class="events__description">Просмотр и обсуждение фильмов на английском языке. Отличный способ улучшить восприятие речи на слух.</p>
+                        <div class="events__footer">
+                            <span class="events__location">Офлайн</span>
+                            <a href="#" class="events__button">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="events__slide">
+                    <div class="events__card">
+                        <div class="events__image">
+                            <img src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Мастер-класс">
+                        </div>
+                        <div class="events__date">15 апреля</div>
+                        <h3 class="events__title">Мастер-класс по произношению</h3>
+                        <p class="events__description">Интенсивный мастер-класс по улучшению произношения с профессиональным фонетистом.</p>
+                        <div class="events__footer">
+                            <span class="events__location">Онлайн</span>
+                            <a href="#" class="events__button">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="events__slide">
+                    <div class="events__card">
+                        <div class="events__image">
+                            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Киноклуб">
+                        </div>
+                        <div class="events__date">Каждая пятница</div>
+                        <h3 class="events__title">Киноклуб на английском</h3>
+                        <p class="events__description">Просмотр и обсуждение фильмов на английском языке. Отличный способ улучшить восприятие речи на слух.</p>
+                        <div class="events__footer">
+                            <span class="events__location">Офлайн</span>
+                            <a href="#" class="events__button">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="events__navigation">
+                <button class="events__arrow events__arrow--prev">←</button>
+                <button class="events__arrow events__arrow--next">→</button>
+            </div> -->
+        </div>
+    </section>
+
+    <section class="results section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Результаты и достижения</h2>
+                <p class="section__subtitle">Успехи наших студентов говорят сами за себя</p>
+            </div>
+            <div class="results__counters">
+                <div class="results__counter">
+                    <div class="results__number">5000+</div>
+                    <div class="results__label">Выпускников</div>
+                </div>
+                <div class="results__counter">
+                    <div class="results__number">98%</div>
+                    <div class="results__label">Успешно сдают экзамены</div>
+                </div>
+                <div class="results__counter">
+                    <div class="results__number">15+</div>
+                    <div class="results__label">Лет опыта</div>
+                </div>
+                <div class="results__counter">
+                    <div class="results__number">45</div>
+                    <div class="results__label">Профессиональных преподавателей</div>
+                </div>
+            </div>
+            <div class="results__certificates">
+                <h3 class="results__subtitle">Наши студенты успешно сдают международные экзамены</h3>
+                <div class="results__certificate-list">
+                    <div class="results__certificate">
+                        <img src="https://sun9-34.userapi.com/impg/DjP6B8x5a9JG6MWfOM6oViN9gNyIYqEvvftelg/16FcPLsTXX0.jpg?size=937x340&quality=96&sign=6304d81d6ffac4591c72be081bcdc740&c_uniq_tag=f4vThTO7SVN9TuxIhgLwuU27SUOmVattGG3kcQsSJjg&type=share" alt="Cambridge Certificate">
+                        <span class="results__certificate-name">Cambridge English</span>
+                    </div>
+                    <div class="results__certificate">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/IELTSlogo.gif?20130716042330" alt="IELTS Certificate">
+                        <span class="results__certificate-name">IELTS</span>
+                    </div>
+                    <div class="results__certificate">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/ETS-TOEFL-navy-RGB.svg/640px-ETS-TOEFL-navy-RGB.svg.png" alt="TOEFL Certificate">
+                        <span class="results__certificate-name">TOEFL</span>
+                    </div>
+                    <!-- <div class="results__certificate">
+                        <img src="https://i.ytimg.com/vi/txS2g1K7NMk/maxresdefault.jpg" alt="Pearson Certificate">
+                        <span class="results__certificate-name">PTE Academic</span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Наш блог</h2>
+                <p class="section__subtitle">Полезные статьи об изучении английского языка</p>
+            </div>
+            <div class="blog__grid">
+                <div class="blog__post">
+                    <div class="blog__image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Как выучить английский быстрее">
+                    </div>
+                    <div class="blog__content">
+                        <div class="blog__category">Советы</div>
+                        <h3 class="blog__title">Как выучить английский быстрее: 7 проверенных способов</h3>
+                        <p class="blog__excerpt">Раскрываем секреты эффективного изучения языка, которые помогут вам добиться заметных результатов в кратчайшие сроки.</p>
+                        <div class="blog__meta">
+                            <span class="blog__date">15 марта 2025</span>
+                            <a href="#" class="blog__link">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="blog__post">
+                    <div class="blog__image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Разговорный английский">
+                    </div>
+                    <div class="blog__content">
+                        <div class="blog__category">Практика</div>
+                        <h3 class="blog__title">10 лучших приложений для практики разговорного английского</h3>
+                        <p class="blog__excerpt">Обзор популярных приложений, которые помогут вам преодолеть языковой барьер и начать свободно говорить на английском.</p>
+                        <div class="blog__meta">
+                            <span class="blog__date">28 февраля 2025</span>
+                            <a href="#" class="blog__link">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="blog__post">
+                    <div class="blog__image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80" alt="Грамматика английского">
+                    </div>
+                    <div class="blog__content">
+                        <div class="blog__category">Грамматика</div>
+                        <h3 class="blog__title">Времена в английском языке: понятное объяснение сложной темы</h3>
+                        <p class="blog__excerpt">Разбираемся в системе времен английского языка простым и доступным языком с наглядными примерами.</p>
+                        <div class="blog__meta">
+                            <span class="blog__date">10 февраля 2025</span>
+                            <a href="#" class="blog__link">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="blog__action">
+                <a href="#" class="button button--secondary">Все статьи</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq section">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Часто задаваемые вопросы</h2>
+                <p class="section__subtitle">Ответы на популярные вопросы о нашей школе</p>
+            </div>
+            <div class="faq__list">
+                <div class="faq__item active">
+                    <div class="faq__question">
+                        <h3>Как определить свой уровень английского языка?</h3>
+                        <span class="faq__icon"></span>
+                    </div>
+                    <div class="faq__answer">
+                        <p>В нашей школе вы можете пройти бесплатное тестирование, которое поможет определить ваш текущий уровень владения языком. Тестирование занимает около 30-40 минут и включает в себя письменную часть и устное собеседование с преподавателем.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <h3>Сколько времени занимает достижение следующего уровня?</h3>
+                        <span class="faq__icon"></span>
+                    </div>
+                    <div class="faq__answer">
+                        <p>В среднем, при регулярных занятиях 2-3 раза в неделю, переход на следующий уровень занимает 4-6 месяцев. Однако скорость прогресса индивидуальна и зависит от многих факторов: начального уровня, интенсивности занятий, выполнения домашних заданий и языковой практики вне уроков.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <h3>Как проходят занятия?</h3>
+                        <span class="faq__icon"></span>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Онлайн-занятия проводятся в Zoom или на нашей собственной образовательной платформе. В процессе урока используются интерактивные материалы, презентации, видео и аудио. Преподаватель видит и слышит всех учеников, может делать заметки на общем экране и контролировать выполнение заданий в реальном времени.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <h3>Можно ли заниматься с носителем языка?</h3>
+                        <span class="faq__icon"></span>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Да, в нашей школе работают преподаватели-носители английского языка из Великобритании, США, Канады и других англоязычных стран. Вы можете выбрать программу с русскоязычным преподавателем, носителем языка или комбинированный формат обучения.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <h3>Выдаете ли вы сертификаты по окончании курса?</h3>
+                        <span class="faq__icon"></span>
+                    </div>
+                    <div class="faq__answer">
+                        <p>По окончании каждого уровня обучения студенты получают сертификат London Express, подтверждающий достигнутый уровень владения английским языком. Также мы проводим подготовку к международным экзаменам, по результатам которых вы можете получить сертификаты Cambridge English, IELTS, TOEFL и других.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq__action">
+                <button class="button button--primary open-popup" data-popup="true">Задать свой вопрос</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <!-- Колонка 1: Логотип и описание -->
+                <div class="footer__column">
+                    <a href="/" class="footer__logo">
+                        <img src="https://ext.same-assets.com/1415033750/3167809569.png" alt="London Express" class="logo">
+                    </a>
+                    <p class="footer__description">
+                        London Express - современная школа английского языка для детей и взрослых. Международные стандарты обучения, сертифицированные преподаватели.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <i class="footer__social-icon">FB</i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="footer__social-icon">VK</i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="footer__social-icon">IG</i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="footer__social-icon">TG</i>
+                        </a>
+                    </div>
+                </div>
+    
+                <!-- Колонка 2: Навигация по курсам -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Наши курсы</h3>
+                    <nav class="footer__nav">
+                        <ul class="footer__menu">
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Английский для детей</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Английский для взрослых</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Корпоративное обучение</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Подготовка к экзаменам</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Онлайн обучение</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Летние программы</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+    
+                <!-- Колонка 3: Полезная информация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Информация</h3>
+                    <nav class="footer__nav">
+                        <ul class="footer__menu">
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">О школе</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Наши преподаватели</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Цены и акции</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Расписание</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Отзывы</a>
+                            </li>
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__link">Блог</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+    
+                <!-- Колонка 4: Контакты -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <div class="footer__contacts">
+                        <div class="footer__contact">
+                            <div class="footer__contact-icon">📍</div>
+                            <div class="footer__contact-info">
+                                <div class="footer__contact-title">Адрес</div>
+                                <div class="footer__contact-text">г. Москва, ул. Ленина, 123</div>
+                            </div>
+                        </div>
+                        <div class="footer__contact">
+                            <div class="footer__contact-icon">📱</div>
+                            <div class="footer__contact-info">
+                                <div class="footer__contact-title">Телефон</div>
+                                <a href="tel:+74951234567" class="footer__contact-link">+7 (495) 123-45-67</a>
+                            </div>
+                        </div>
+                        <div class="footer__contact">
+                            <div class="footer__contact-icon">✉️</div>
+                            <div class="footer__contact-info">
+                                <div class="footer__contact-title">Email</div>
+                                <a href="mailto:info@london-express.ru" class="footer__contact-link">info@london-express.ru</a>
+                            </div>
+                        </div>
+                        <div class="footer__contact">
+                            <div class="footer__contact-icon">🕒</div>
+                            <div class="footer__contact-info">
+                                <div class="footer__contact-title">Режим работы</div>
+                                <div class="footer__contact-text">Пн-Пт: 9:00 - 21:00<br>Сб-Вс: 10:00 - 18:00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer__cta">
+                        <a href="#" class="button button--outline-white open-popup" data-popup="true">Записаться на бесплатный урок</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Нижняя часть подвала -->
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    © 2023 London Express. Все права защищены.
+                </div>
+                <div class="footer__policy">
+                    <a href="#" class="footer__policy-link">Политика конфиденциальности</a>
+                    <a href="#" class="footer__policy-link">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="popup" id="requestPopup">
+        <div class="popup__overlay"></div>
+        <div class="popup__content">
+            <button class="popup__close" aria-label="Закрыть"></button>
+            <div class="popup__header">
+                <h3 class="popup__title">Запишитесь на бесплатный урок</h3>
+                <p class="popup__subtitle">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+            </div>
+            <form class="popup__form form">
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Ваше имя *" required>
+                </div>
+                <div class="form__group">
+                    <input type="tel" class="form__input" placeholder="Ваш телефон *" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" class="form__input" placeholder="Ваш E-mail" required>
+                </div>
+                <div class="form__group">
+                    <select class="form__select">
+                        <option value="" disabled selected>Выберите направление</option>
+                        <option value="adults">Курсы для взрослых</option>
+                        <option value="kids">Курсы для детей</option>
+                        <option value="teens">Курсы для подростков</option>
+                        <option value="business">Бизнес-английский</option>
+                        <option value="exams">Подготовка к экзаменам</option>
+                    </select>
+                </div>
+                <div class="form__actions">
+                    <button type="submit" class="form__button button button--primary button--large">Отправить заявку</button>
+                </div>
+                <div class="form__privacy">
+                    <label class="form__privacy-label">
+                        <input type="checkbox" class="form__privacy-checkbox" checked>
+                        <span class="form__privacy-text">Я согласен с <a href="#">политикой конфиденциальности</a></span>
+                    </label>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <button class="floating-button pulse" id="floatingRequestButton">
+        <span class="floating-button__icon">📝</span>
+        <span class="floating-button__text">Записаться на бесплатный урок</span>
+    </button>
+</body>
+</html>
